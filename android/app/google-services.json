@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "509410601718",
+    "project_id": "raimu-d6394",
+    "storage_bucket": "raimu-d6394.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:509410601718:android:70a859566ba90614be9ad7",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDApmUsqq9oK5xaf7G3qIwE2gnsPG-Pfxw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
